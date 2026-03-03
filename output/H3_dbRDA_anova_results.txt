@@ -1,0 +1,35 @@
+Global db-RDA (CAP) test:
+
+Permutation test for capscale under reduced model
+Permutation: free
+Number of permutations: 999
+
+Model: capscale(formula = dist_bray ~ Tree_count + Cover_area + Temperature + Precipitation + Humidity + pH + CO2 + Enz_b_glucosid + Enz_polif_oxid + Enz_fosfomon, data = env_scaled_df[, all_vars, drop = FALSE])
+         Df SumOfSqs      F Pr(>F)    
+Model    10   3.6988 2.0713  0.001 ***
+Residual  7   1.2500                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+db-RDA terms (environmental variables):
+
+Permutation test for capscale under reduced model
+Terms added sequentially (first to last)
+Permutation: free
+Number of permutations: 999
+
+Model: capscale(formula = dist_bray ~ Tree_count + Cover_area + Temperature + Precipitation + Humidity + pH + CO2 + Enz_b_glucosid + Enz_polif_oxid + Enz_fosfomon, data = env_scaled_df[, all_vars, drop = FALSE])
+               Df SumOfSqs      F Pr(>F)    
+Tree_count      1  0.41312 2.3134  0.011 *  
+Cover_area      1  0.29354 1.6438  0.069 .  
+Temperature     1  0.33922 1.8996  0.036 *  
+Precipitation   1  0.39359 2.2041  0.015 *  
+Humidity        1  0.83041 4.6502  0.001 ***
+pH              1  0.15227 0.8527  0.597    
+CO2             1  0.35156 1.9687  0.017 *  
+Enz_b_glucosid  1  0.43810 2.4533  0.007 ** 
+Enz_polif_oxid  1  0.28289 1.5841  0.076 .  
+Enz_fosfomon    1  0.20407 1.1428  0.312    
+Residual        7  1.25001                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

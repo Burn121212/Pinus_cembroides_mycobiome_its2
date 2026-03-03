@@ -1,0 +1,28 @@
+### H1 – Substrate effect (Soil vs. Litter)
+
+Kruskal–Wallis tests (no post-hoc needed since only two groups):
+
+
+	Kruskal-Wallis rank sum test
+
+data:  Richness by Substrate
+Kruskal-Wallis chi-squared = 4.306, df = 1, p-value = 0.03798
+
+
+	Kruskal-Wallis rank sum test
+
+data:  Shannon by Substrate
+Kruskal-Wallis chi-squared = 0.23587, df = 1, p-value = 0.6272
+
+
+	Kruskal-Wallis rank sum test
+
+data:  Simpson by Substrate
+Kruskal-Wallis chi-squared = 0.0019493, df = 1, p-value = 0.9648
+
+
+	Kruskal-Wallis rank sum test
+
+data:  Fisher by Substrate
+Kruskal-Wallis chi-squared = 4.306, df = 1, p-value = 0.03798
+

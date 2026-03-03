@@ -1,0 +1,6 @@
+OTU	s.Disturbed_Litter	s.Disturbed_Soil	s.Mature_Litter	s.Mature_Soil	s.Plantation_Litter	s.Plantation_Soil	index	stat	p.value	kingdom	phylum	class	order	family	primary_lifestyle	genus	species
+Sclerococcum_sp_2	0	0	0	1	0	0	4	1	0.004	Fungi	Ascomycota	Eurotiomycetes	Sclerococcales	Dactylosporaceae	lichen_parasite	Sclerococcum	Sclerococcum_sp
+Tomentella_sp_41	0	0	0	1	0	0	4	1	0.004	Fungi	Basidiomycota	Agaricomycetes	Thelephorales	Thelephoraceae	ectomycorrhizal	Tomentella	Tomentella_sp
+Astraeus_morganii_1	0	0	0	1	0	0	4	1	0.004	Fungi	Basidiomycota	Agaricomycetes	Boletales	Diplocystidiaceae	ectomycorrhizal	Astraeus	Astraeus_morganii
+Orbiliales_sp_10	0	0	0	1	0	0	4	1	0.004	Fungi	Ascomycota	Orbiliomycetes	Orbiliales	Orbiliales_fam_Incertae_sedis	unknown	Orbiliales_gen_Incertae_sedis	Orbiliales_sp
+Geoglossum_sp_3	0	0	0	1	0	0	4	1	0.004	Fungi	Ascomycota	Geoglossomycetes	Geoglossales	Geoglossaceae	soil_saprotroph	Geoglossum	Geoglossum_sp

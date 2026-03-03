@@ -1,0 +1,80 @@
+########################################################
+VARIABLE-SPECIFIC PERMUTATION TESTS (999 permutations)
+########################################################
+
+----- FULL ABIOTIC MODEL (A full) -----
+
+Permutation test for rda under reduced model
+Terms added sequentially (first to last)
+Permutation: free
+Number of permutations: 999
+
+Model: rda(formula = comm_hell ~ Tree_count + Cover_area + Temperature + Precipitation + Humidity + pH + CO2, data = envA_df)
+              Df Variance      F Pr(>F)    
+Tree_count     1 0.047303 1.5895  0.088 .  
+Cover_area     1 0.034985 1.1755  0.240    
+Temperature    1 0.041398 1.3910  0.142    
+Precipitation  1 0.048665 1.6352  0.079 .  
+Humidity       1 0.117439 3.9461  0.001 ***
+pH             1 0.020874 0.7014  0.845    
+CO2            1 0.047045 1.5808  0.100 .  
+Residual      10 0.297606                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+----- FULL ENZYMATIC MODEL (B full) -----
+
+Permutation test for rda under reduced model
+Terms added sequentially (first to last)
+Permutation: free
+Number of permutations: 999
+
+Model: rda(formula = comm_hell ~ Enz_b_glucosid + Enz_polif_oxid + Enz_leuc_aminop + Enz_fosfomon, data = envB_df)
+                Df Variance      F Pr(>F)    
+Enz_b_glucosid   1  0.13431 4.3208  0.001 ***
+Enz_polif_oxid   1  0.02689 0.8651  0.554    
+Enz_leuc_aminop  1  0.04798 1.5434  0.079 .  
+Enz_fosfomon     1  0.04202 1.3517  0.167    
+Residual        13  0.40411                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+----- PARTIAL MODEL A | B (Abiotic unique) -----
+
+Permutation test for rda under reduced model
+Terms added sequentially (first to last)
+Permutation: free
+Number of permutations: 999
+
+Model: rda(formula = comm_hell ~ Tree_count + Cover_area + Temperature + Precipitation + Humidity + pH + CO2 + Condition(condB_mat), data = envA_df)
+              Df Variance      F Pr(>F)   
+Tree_count     1 0.043474 1.7723  0.026 * 
+Cover_area     1 0.034084 1.3895  0.097 . 
+Temperature    1 0.033821 1.3788  0.117   
+Precipitation  1 0.054749 2.2320  0.007 **
+Humidity       1 0.027516 1.1218  0.311   
+pH             1 0.030407 1.2396  0.202   
+CO2            1 0.032885 1.3406  0.137   
+Residual       6 0.147176                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+----- PARTIAL MODEL B | A (Enzymatic unique) -----
+
+Permutation test for rda under reduced model
+Terms added sequentially (first to last)
+Permutation: free
+Number of permutations: 999
+
+Model: rda(formula = comm_hell ~ Enz_b_glucosid + Enz_polif_oxid + Enz_leuc_aminop + Enz_fosfomon + Condition(condA_mat), data = envB_df)
+                Df Variance      F Pr(>F)   
+Enz_b_glucosid   1 0.059865 2.4405  0.010 **
+Enz_polif_oxid   1 0.034938 1.4243  0.158   
+Enz_leuc_aminop  1 0.026965 1.0993  0.341   
+Enz_fosfomon     1 0.028662 1.1685  0.316   
+Residual         6 0.147176                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

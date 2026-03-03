@@ -1,0 +1,94 @@
+### H2 – Condition effect within each Substrate
+
+SOIL – Kruskal–Wallis:
+
+
+	Kruskal-Wallis rank sum test
+
+data:  Richness by Condition
+Kruskal-Wallis chi-squared = 6.4889, df = 2, p-value = 0.03899
+
+
+	Kruskal-Wallis rank sum test
+
+data:  Shannon by Condition
+Kruskal-Wallis chi-squared = 5.4222, df = 2, p-value = 0.06646
+
+
+	Kruskal-Wallis rank sum test
+
+data:  Simpson by Condition
+Kruskal-Wallis chi-squared = 5.4222, df = 2, p-value = 0.06646
+
+
+	Kruskal-Wallis rank sum test
+
+data:  Fisher by Condition
+Kruskal-Wallis chi-squared = 6.4889, df = 2, p-value = 0.03899
+
+
+SOIL – Dunn tests (BH corrected):
+
+              Comparison         Z   P.unadj      P.adj
+1     Disturbed - Mature -1.490712 0.1360371 0.20405569
+2 Disturbed - Plantation  1.043498 0.2967175 0.29671753
+3    Mature - Plantation  2.534210 0.0112701 0.03381031
+              Comparison          Z    P.unadj      P.adj
+1     Disturbed - Mature -0.1490712 0.88149745 0.88149745
+2 Disturbed - Plantation  1.9379256 0.05263230 0.07894845
+3    Mature - Plantation  2.0869968 0.03688843 0.11066528
+              Comparison         Z    P.unadj      P.adj
+1     Disturbed - Mature 0.1490712 0.88149745 0.88149745
+2 Disturbed - Plantation 2.0869968 0.03688843 0.11066528
+3    Mature - Plantation 1.9379256 0.05263230 0.07894845
+              Comparison         Z   P.unadj      P.adj
+1     Disturbed - Mature -1.490712 0.1360371 0.20405569
+2 Disturbed - Plantation  1.043498 0.2967175 0.29671753
+3    Mature - Plantation  2.534210 0.0112701 0.03381031
+
+
+LITTER – Kruskal–Wallis:
+
+
+	Kruskal-Wallis rank sum test
+
+data:  Richness by Condition
+Kruskal-Wallis chi-squared = 1.0667, df = 2, p-value = 0.5866
+
+
+	Kruskal-Wallis rank sum test
+
+data:  Shannon by Condition
+Kruskal-Wallis chi-squared = 0.62222, df = 2, p-value = 0.7326
+
+
+	Kruskal-Wallis rank sum test
+
+data:  Simpson by Condition
+Kruskal-Wallis chi-squared = 2.2222, df = 2, p-value = 0.3292
+
+
+	Kruskal-Wallis rank sum test
+
+data:  Fisher by Condition
+Kruskal-Wallis chi-squared = 1.0667, df = 2, p-value = 0.5866
+
+
+LITTER – Dunn tests (BH corrected):
+
+              Comparison          Z   P.unadj     P.adj
+1     Disturbed - Mature -0.8944272 0.3710934 0.5566401
+2 Disturbed - Plantation -0.8944272 0.3710934 1.0000000
+3    Mature - Plantation  0.0000000 1.0000000 1.0000000
+              Comparison          Z   P.unadj     P.adj
+1     Disturbed - Mature -0.1490712 0.8814975 0.8814975
+2 Disturbed - Plantation -0.7453560 0.4560565 1.0000000
+3    Mature - Plantation -0.5962848 0.5509850 0.8264775
+              Comparison         Z   P.unadj     P.adj
+1     Disturbed - Mature  1.490712 0.1360371 0.4081114
+2 Disturbed - Plantation  0.745356 0.4560565 0.4560565
+3    Mature - Plantation -0.745356 0.4560565 0.6840848
+              Comparison          Z   P.unadj     P.adj
+1     Disturbed - Mature -0.8944272 0.3710934 0.5566401
+2 Disturbed - Plantation -0.8944272 0.3710934 1.0000000
+3    Mature - Plantation  0.0000000 1.0000000 1.0000000

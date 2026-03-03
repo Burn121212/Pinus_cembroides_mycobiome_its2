@@ -1,0 +1,45 @@
+Kruskal–Wallis tests for Condition (H2):
+
+
+	Kruskal-Wallis rank sum test
+
+data:  Richness by Condition
+Kruskal-Wallis chi-squared = 3.5556, df = 2, p-value = 0.169
+
+
+	Kruskal-Wallis rank sum test
+
+data:  Shannon by Condition
+Kruskal-Wallis chi-squared = 2.2105, df = 2, p-value = 0.3311
+
+
+	Kruskal-Wallis rank sum test
+
+data:  Simpson by Condition
+Kruskal-Wallis chi-squared = 4.4561, df = 2, p-value = 0.1077
+
+
+	Kruskal-Wallis rank sum test
+
+data:  Fisher by Condition
+Kruskal-Wallis chi-squared = 3.5556, df = 2, p-value = 0.169
+
+
+Dunn post hoc tests for Condition (H2):
+
+              Comparison          Z    P.unadj     P.adj
+1     Disturbed - Mature -1.5140666 0.13000895 0.3900268
+2 Disturbed - Plantation  0.2162952 0.82875763 1.0000000
+3    Mature - Plantation  1.7303618 0.08356565 0.2506969
+              Comparison          Z   P.unadj     P.adj
+1     Disturbed - Mature -0.4866643 0.6264963 1.0000000
+2 Disturbed - Plantation  0.9733285 0.3303900 0.9911701
+3    Mature - Plantation  1.4599928 0.1442921 0.4328762
+              Comparison         Z    P.unadj     P.adj
+1     Disturbed - Mature 0.9733285 0.33039005 0.9911701
+2 Disturbed - Plantation 2.1088785 0.03495507 0.1048652
+3    Mature - Plantation 1.1355499 0.25614497 0.7684349
+              Comparison          Z    P.unadj     P.adj
+1     Disturbed - Mature -1.5140666 0.13000895 0.3900268
+2 Disturbed - Plantation  0.2162952 0.82875763 1.0000000
+3    Mature - Plantation  1.7303618 0.08356565 0.2506969

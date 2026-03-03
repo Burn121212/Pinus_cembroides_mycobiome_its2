@@ -1,0 +1,32 @@
+Global db-RDA (abiotic/structural predictors only):
+
+Permutation test for capscale under reduced model
+Permutation: free
+Number of permutations: 999
+
+Model: capscale(formula = dist_bray_abio ~ Tree_count + Cover_area + Temperature + Precipitation + Humidity + pH + CO2, data = env_abio_scaled_df[, all_vars_abio, drop = FALSE])
+         Df SumOfSqs      F Pr(>F)    
+Model     7   2.7737 1.8218  0.001 ***
+Residual 10   2.1751                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Terms (abiotic predictors):
+
+Permutation test for capscale under reduced model
+Terms added sequentially (first to last)
+Permutation: free
+Number of permutations: 999
+
+Model: capscale(formula = dist_bray_abio ~ Tree_count + Cover_area + Temperature + Precipitation + Humidity + pH + CO2, data = env_abio_scaled_df[, all_vars_abio, drop = FALSE])
+              Df SumOfSqs      F Pr(>F)    
+Tree_count     1  0.41312 1.8993  0.039 *  
+Cover_area     1  0.29354 1.3496  0.141    
+Temperature    1  0.33922 1.5596  0.081 .  
+Precipitation  1  0.39359 1.8096  0.031 *  
+Humidity       1  0.83041 3.8178  0.001 ***
+pH             1  0.15227 0.7001  0.825    
+CO2            1  0.35156 1.6163  0.056 .  
+Residual      10  2.17507                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

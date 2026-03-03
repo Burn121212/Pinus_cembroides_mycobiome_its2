@@ -1,0 +1,58 @@
+### Permutation tests (999 permutations)
+
+Block A (Abiotic) – full model:
+Permutation test for rda under reduced model
+Permutation: free
+Number of permutations: 999
+
+Model: rda(formula = comm_hell ~ Tree_count + Cover_area + Temperature + Precipitation + Humidity + pH + CO2, data = envA_sc)
+         Df Variance      F Pr(>F)    
+Model     7  0.35771 1.7171  0.001 ***
+Residual 10  0.29761                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Adjusted R2 (A full): 0.2279578
+
+Block B (Enzymatic) – full model:
+Permutation test for rda under reduced model
+Permutation: free
+Number of permutations: 999
+
+Model: rda(formula = comm_hell ~ Enz_b_glucosid + Enz_polif_oxid + Enz_leuc_aminop + Enz_fosfomon, data = envB_sc)
+         Df Variance      F Pr(>F)    
+Model     4  0.25120 2.0202  0.001 ***
+Residual 13  0.40411                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Adjusted R2 (B full): 0.1935853
+
+Unique effect of A | B (partial RDA):
+Permutation test for rda under reduced model
+Permutation: free
+Number of permutations: 999
+
+Model: rda(formula = comm_hell ~ Tree_count + Cover_area + Temperature + Precipitation + Humidity + pH + CO2, data = envA_sc, Condition = envB_sc)
+         Df Variance      F Pr(>F)    
+Model     7  0.35771 1.7171  0.001 ***
+Residual 10  0.29761                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Adjusted R2 (A unique): 0.2279578
+
+Unique effect of B | A (partial RDA):
+Permutation test for rda under reduced model
+Permutation: free
+Number of permutations: 999
+
+Model: rda(formula = comm_hell ~ Enz_b_glucosid + Enz_polif_oxid + Enz_leuc_aminop + Enz_fosfomon, data = envB_sc, Condition = envA_sc)
+         Df Variance      F Pr(>F)    
+Model     4  0.25120 2.0202  0.001 ***
+Residual 13  0.40411                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Adjusted R2 (B unique): 0.1935853
+

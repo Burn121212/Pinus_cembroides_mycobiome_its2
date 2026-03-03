@@ -1,0 +1,36 @@
+PERMANOVA (Substrate * Condition) – combined test of H1 and H2:
+
+Permutation test for adonis under reduced model
+Terms added sequentially (first to last)
+Permutation: free
+Number of permutations: 999
+
+adonis2(formula = dist_bray ~ Substrate * Condition, data = meta_df, permutations = 999)
+                    Df SumOfSqs      R2      F Pr(>F)    
+Substrate            1   1.1920 0.24087 6.1842  0.001 ***
+Condition            2   0.9769 0.19741 2.5342  0.003 ** 
+Substrate:Condition  2   0.4668 0.09434 1.2110  0.194    
+Residual            12   2.3130 0.46739                  
+Total               17   4.9488 1.00000                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Multivariate dispersion by Substrate:
+
+Analysis of Variance Table
+
+Response: Distances
+          Df   Sum Sq   Mean Sq F value Pr(>F)
+Groups     1 0.002423 0.0024230  0.2626 0.6154
+Residuals 16 0.147661 0.0092288               
+
+Multivariate dispersion by Condition:
+
+Analysis of Variance Table
+
+Response: Distances
+          Df   Sum Sq   Mean Sq F value  Pr(>F)   
+Groups     2 0.022571 0.0112857  8.5602 0.00331 **
+Residuals 15 0.019776 0.0013184                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

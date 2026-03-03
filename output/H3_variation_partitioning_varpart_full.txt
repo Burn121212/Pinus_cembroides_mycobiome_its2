@@ -1,0 +1,31 @@
+### Variation partitioning (varpart)
+Response: Hellinger-transformed OTU table (samples x OTUs)
+Block A: Abiotic + stand structure
+Block B: Enzymatic activities
+
+
+Partition of variance in RDA 
+
+Call: varpart(Y = comm_hell, X = envA_sc, envB_sc)
+
+Explanatory tables:
+X1:  envA_sc
+X2:  envB_sc 
+
+No. of explanatory tables: 2 
+Total variation (SS): 11.14 
+            Variance: 0.65531 
+No. of observations: 18 
+
+Partition table:
+                     Df R.squared Adj.R.squared Testable
+[a+c] = X1            7   0.54586       0.22796     TRUE
+[b+c] = X2            4   0.38333       0.19359     TRUE
+[a+b+c] = X1+X2      11   0.77541       0.36367     TRUE
+Individual fractions                                    
+[a] = X1|X2           7                 0.17008     TRUE
+[b] = X2|X1           4                 0.13571     TRUE
+[c]                   0                 0.05788    FALSE
+[d] = Residuals                         0.63633    FALSE
+---
+Use function ‘rda’ to test significance of fractions of interest
