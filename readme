@@ -1,0 +1,22 @@
+# Vertical Stratification and Management-Driven Shifts in Soil and Litter Fungal Communities Associated with *Pinus cembroides*
+
+This repository contains the datasets, scripts, and analysis workflow used in the manuscript:
+
+Águila, B. et al. (2026).  
+"Vertical Stratification and Management-Driven Shifts in Soil and Litter Fungal Communities Associated with *Pinus cembroides* at Its Southern Distribution Limit."  
+Submitted to *Diversity* (Special Issue: Microbiome Dynamics and Ecological Mechanisms Under Urbanization and Climate Change).
+
+---
+
+## 📌 Study Overview
+
+This study characterizes soil and litter fungal communities associated with *Pinus cembroides* across a gradient of forest management (mature forests, disturbed stands, and plantations) in a semi-arid ecotonal region of Mexico.
+
+Using ITS2 metabarcoding, we evaluated:
+
+- Alpha diversity (richness, Shannon, Fisher’s alpha)
+- Beta diversity partitioning (βSOR, βSIM, βSNE)
+- Indicator species analysis
+- NMDS and PERMANOVA
+- Distance-based redundancy analysis (db-RDA)
+- Environmental and enzymatic correlates of community structure
